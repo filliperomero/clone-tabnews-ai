@@ -2,7 +2,7 @@
 
 ## Project
 
-**curso-ia** is a small Next.js app, likely a course exercise ("curso de IA" = "AI course").
+**curso-ia** is a Next.js app built as a course exercise ("curso de IA" = "AI course"). The goal is to build a clone of TabNews. The GitHub repository is `filliperomero/clone-tabnews-ai`.
 
 ## Stack
 
