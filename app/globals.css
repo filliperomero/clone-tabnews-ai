@@ -9,14 +9,50 @@ body {
   justify-content: center;
   align-items: center;
   font-family: Arial, Helvetica, sans-serif;
+  background: #f6f8fa;
+  color: #1f2328;
 }
 
-ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+.construction {
+  max-width: 720px;
+  padding: 2rem;
   text-align: center;
-  font-size: 3rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  background: #fff4c2;
+  font-weight: bold;
   text-transform: uppercase;
-  line-height: 1.6;
+  letter-spacing: 0.05em;
+}
+
+.construction h1 {
+  font-size: 1.8rem;
+  line-height: 1.4;
+  margin: 1.5rem 0;
+}
+
+.count {
+  font-size: 1.2rem;
+  color: #57606a;
+}
+
+.count strong {
+  font-size: 2rem;
+  color: #1f2328;
+}
+
+.construction a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #0969da;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.construction a:hover {
+  text-decoration: underline;
 }
