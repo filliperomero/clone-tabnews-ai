@@ -1,6 +1,8 @@
 import ConfettiCelebration from "./confetti-celebration";
 
-export const dynamic = "force-dynamic";
+// Regenerate the page in the background at most once per minute (ISR),
+// so visitors get a cached page instead of waiting on the TabNews API.
+export const revalidate = 60;
 
 const TABNEWS_URL = "https://www.tabnews.com.br";
 
@@ -8,7 +10,7 @@ async function getPublishedContentsCount(): Promise<number | null> {
   try {
     const response = await fetch(
       `${TABNEWS_URL}/api/v1/contents?page=1&per_page=1&strategy=new`,
-      { cache: "no-store" },
+      { next: { revalidate }, signal: AbortSignal.timeout(5000) },
     );
 
     if (!response.ok) return null;
