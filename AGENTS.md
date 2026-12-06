@@ -10,9 +10,15 @@
 - React
 - TypeScript
 - Plain CSS for styling
+- ESLint (`eslint-config-next`) for linting and Prettier for formatting
 
 ## Commands
 
 - `dev`: start the dev server (`next dev`)
 - `build`: production build (`next build`)
 - `start`: serve the production build (`next start`)
+- `lint`: lint the project with ESLint (`eslint`)
+- `format`: format all files with Prettier (`prettier --write .`)
+- `format:check`: check formatting without changing files (`prettier --check .`)
+
+Use pnpm to run commands and manage dependencies (e.g. `pnpm lint`).

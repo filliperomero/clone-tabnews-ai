@@ -1,0 +1,6 @@
+# Third-party agent skills (kept identical to upstream, see skills-lock.json)
+.agents/
+.claude/
+skills-lock.json
+
+pnpm-lock.yaml
