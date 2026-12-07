@@ -21,4 +21,6 @@
 - `format`: format all files with Prettier (`prettier --write .`)
 - `format:check`: check formatting without changing files (`prettier --check .`)
 
+A Husky pre-commit hook runs lint-staged, which applies `eslint --fix` and `prettier --write` to staged files. Unfixable ESLint errors or warnings block the commit.
+
 Use pnpm to run commands and manage dependencies (e.g. `pnpm lint`).
